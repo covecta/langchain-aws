@@ -342,6 +342,7 @@ class UnifiedRepository:
                 "type": {"S": payload_type},
                 "ref_loc": {"S": ref_loc},
                 "ref_key": {"S": ref_key},
+                "ts": {"N": str(int(time.time()))},
             }
 
             if parent_checkpoint_id:
